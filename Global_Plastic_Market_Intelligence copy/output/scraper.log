@@ -1,0 +1,352 @@
+2026-07-08 15:49:20,939 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-08 15:49:20,939 - main - INFO - Executing scraper: ChemOrbis
+2026-07-08 15:49:20,939 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-08 15:49:21,944 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-08 15:49:29,669 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-08 15:49:29,669 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-08 15:49:29,670 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-08 15:49:29,670 - main - INFO - Executing scraper: Polymerupdate
+2026-07-08 15:49:29,670 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-08 15:49:30,675 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-08 15:49:37,031 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-08 15:49:37,031 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-08 15:49:37,032 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-08 15:49:37,033 - main - INFO - Executing scraper: Plastemart
+2026-07-08 15:49:37,033 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-08 15:49:38,038 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-08 15:49:40,644 - plastemart_scraper - INFO - Discovered 39 uploaded price sheets on Plastemart.
+2026-07-08 15:49:44,953 - main - INFO - Finished executing Plastemart. Captured items: Prices (34106), Competitors (0), Customers (0), Materials (34106), Regions (34106)
+2026-07-08 15:49:44,953 - main - INFO - Executing scraper: IndiaMART
+2026-07-08 15:49:44,953 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-08 15:49:45,959 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-08 15:49:46,687 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-08 15:49:46,687 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-08 15:49:46,690 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-08 15:49:46,690 - main - INFO - Executing scraper: Alibaba
+2026-07-08 15:49:46,690 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-08 15:49:47,696 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-08 15:49:51,085 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-08 15:49:51,085 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-08 15:49:51,087 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-08 15:49:51,087 - main - INFO - Executing scraper: TradeIndia
+2026-07-08 15:49:51,087 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-08 15:49:52,092 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-08 15:49:53,189 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-08 15:49:53,189 - main - INFO - Executing scraper: Global Sources
+2026-07-08 15:49:53,189 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-08 15:49:54,194 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-08 15:49:55,441 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-08 15:49:55,441 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-08 15:49:55,442 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-08 15:49:55,443 - main - INFO - Executing scraper: Materials Catalog
+2026-07-08 15:49:55,443 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-08 15:49:56,448 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-08 15:49:58,925 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-07-08 15:50:00,930 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-08 15:50:00,939 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-07-08 15:50:04,944 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-08 15:50:04,952 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-07-08 15:50:12,954 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-08 15:50:12,954 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-08 15:50:12,954 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-08 15:50:12,955 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-08 15:50:15,483 - main - INFO - Successfully generated prices.csv with 42 records at /Users/sneha/.gemini/antigravity-ide/scratch/Global_Plastic_Market_Intelligence/output/prices.csv
+2026-07-08 15:50:15,483 - main - INFO - Successfully generated competitors.csv with 16 records at /Users/sneha/.gemini/antigravity-ide/scratch/Global_Plastic_Market_Intelligence/output/competitors.csv
+2026-07-08 15:50:15,483 - main - INFO - Successfully generated customers.csv with 8 records at /Users/sneha/.gemini/antigravity-ide/scratch/Global_Plastic_Market_Intelligence/output/customers.csv
+2026-07-08 15:50:15,484 - main - INFO - Successfully generated materials.csv with 83 records at /Users/sneha/.gemini/antigravity-ide/scratch/Global_Plastic_Market_Intelligence/output/materials.csv
+2026-07-08 15:50:15,485 - main - INFO - Successfully generated regions.csv with 1113 records at /Users/sneha/.gemini/antigravity-ide/scratch/Global_Plastic_Market_Intelligence/output/regions.csv
+2026-07-08 15:50:15,485 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!
+2026-07-09 15:48:53,211 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-09 15:48:53,211 - main - INFO - Executing scraper: ChemOrbis
+2026-07-09 15:48:53,211 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-09 15:48:54,212 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-09 15:48:56,254 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-09 15:48:56,254 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-09 15:48:56,256 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:48:56,256 - main - INFO - Executing scraper: Polymerupdate
+2026-07-09 15:48:56,257 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-09 15:48:57,257 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-09 15:48:57,910 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-09 15:48:57,911 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-09 15:48:57,913 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:48:57,913 - main - INFO - Executing scraper: Plastemart
+2026-07-09 15:48:57,913 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-09 15:48:58,913 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-09 15:49:00,651 - plastemart_scraper - INFO - Discovered 40 uploaded price sheets on Plastemart.
+2026-07-09 15:49:02,585 - plastemart_scraper - ERROR - Error in Plastemart crawling: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sneha c\\Downloads\\Global_Plastic_Market_Intelligence copy\\Global_Plastic_Market_Intelligence copy\\temp_downloads\\25-06-2026-PVC-Reliance.xlsx'
+2026-07-09 15:49:02,600 - main - INFO - Finished executing Plastemart. Captured items: Prices (7279), Competitors (0), Customers (0), Materials (7279), Regions (7279)
+2026-07-09 15:49:02,600 - main - INFO - Executing scraper: IndiaMART
+2026-07-09 15:49:02,600 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-09 15:49:03,601 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:49:04,486 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-09 15:49:04,486 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-09 15:49:04,488 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:49:04,488 - main - INFO - Executing scraper: Alibaba
+2026-07-09 15:49:04,488 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-09 15:49:05,489 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-09 15:49:07,161 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:49:07,161 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-09 15:49:07,164 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:49:07,165 - main - INFO - Executing scraper: TradeIndia
+2026-07-09 15:49:07,165 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-09 15:49:08,165 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-09 15:49:09,185 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-09 15:49:09,185 - main - INFO - Executing scraper: Global Sources
+2026-07-09 15:49:09,186 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-09 15:49:10,187 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:49:11,244 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:49:11,244 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-09 15:49:11,246 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-09 15:49:11,246 - main - INFO - Executing scraper: Materials Catalog
+2026-07-09 15:49:11,246 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-09 15:49:12,247 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-09 15:49:12,310 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:49:14,311 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-09 15:49:14,313 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:49:18,313 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-09 15:49:18,317 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:49:26,318 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-09 15:49:26,318 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-09 15:49:26,318 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:49:26,319 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-09 15:49:28,689 - main - INFO - Successfully generated prices.csv with 34 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\prices.csv
+2026-07-09 15:49:28,691 - main - INFO - Successfully generated competitors.csv with 16 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\competitors.csv
+2026-07-09 15:49:28,693 - main - INFO - Successfully generated customers.csv with 8 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\customers.csv
+2026-07-09 15:49:28,695 - main - INFO - Successfully generated materials.csv with 75 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\materials.csv
+2026-07-09 15:49:28,700 - main - INFO - Successfully generated regions.csv with 752 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\regions.csv
+2026-07-09 15:49:28,700 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!
+2026-07-09 15:49:53,160 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-09 15:49:53,160 - main - INFO - Executing scraper: ChemOrbis
+2026-07-09 15:49:53,161 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-09 15:49:54,161 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-09 15:49:55,671 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-09 15:49:55,672 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-09 15:49:55,673 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:49:55,673 - main - INFO - Executing scraper: Polymerupdate
+2026-07-09 15:49:55,673 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-09 15:49:56,674 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-09 15:49:57,302 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-09 15:49:57,302 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-09 15:49:57,304 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:49:57,304 - main - INFO - Executing scraper: Plastemart
+2026-07-09 15:49:57,304 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-09 15:49:58,304 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-09 15:49:59,994 - plastemart_scraper - INFO - Discovered 40 uploaded price sheets on Plastemart.
+2026-07-09 15:50:02,058 - plastemart_scraper - ERROR - Error in Plastemart crawling: [WinError 145] The directory is not empty: 'C:\\Users\\sneha c\\Downloads\\Global_Plastic_Market_Intelligence copy\\Global_Plastic_Market_Intelligence copy\\temp_downloads'
+2026-07-09 15:50:02,058 - plastemart_scraper - INFO - Generating realistic fallback data for Plastemart price circulars...
+2026-07-09 15:50:02,063 - main - INFO - Finished executing Plastemart. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:50:02,063 - main - INFO - Executing scraper: IndiaMART
+2026-07-09 15:50:02,063 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-09 15:50:03,063 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:50:04,313 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-09 15:50:04,314 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-09 15:50:04,315 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:50:04,315 - main - INFO - Executing scraper: Alibaba
+2026-07-09 15:50:04,316 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-09 15:50:05,317 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-09 15:50:06,350 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:50:06,350 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-09 15:50:06,352 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:50:06,352 - main - INFO - Executing scraper: TradeIndia
+2026-07-09 15:50:06,352 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-09 15:50:07,353 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-09 15:50:08,078 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-09 15:50:08,078 - main - INFO - Executing scraper: Global Sources
+2026-07-09 15:50:08,078 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-09 15:50:09,079 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:50:09,821 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:50:09,821 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-09 15:50:09,823 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-09 15:50:09,824 - main - INFO - Executing scraper: Materials Catalog
+2026-07-09 15:50:09,824 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-09 15:50:10,824 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-09 15:50:10,828 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:50:12,830 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-09 15:50:12,831 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:50:16,832 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-09 15:50:16,836 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:50:24,837 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-09 15:50:24,837 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-09 15:50:24,838 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:50:24,838 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-09 15:50:24,907 - main - INFO - Successfully generated prices.csv with 36 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\prices.csv
+2026-07-09 15:50:24,909 - main - INFO - Successfully generated competitors.csv with 16 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\competitors.csv
+2026-07-09 15:50:24,911 - main - INFO - Successfully generated customers.csv with 8 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\customers.csv
+2026-07-09 15:50:24,914 - main - INFO - Successfully generated materials.csv with 77 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\materials.csv
+2026-07-09 15:50:24,916 - main - INFO - Successfully generated regions.csv with 74 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\regions.csv
+2026-07-09 15:50:24,917 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!
+2026-07-09 15:50:49,629 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-09 15:50:49,629 - main - INFO - Executing scraper: ChemOrbis
+2026-07-09 15:50:49,629 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-09 15:50:50,629 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-09 15:50:52,095 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-09 15:50:52,095 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-09 15:50:52,097 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:50:52,097 - main - INFO - Executing scraper: Polymerupdate
+2026-07-09 15:50:52,097 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-09 15:50:53,097 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-09 15:50:53,727 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-09 15:50:53,728 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-09 15:50:53,730 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:50:53,730 - main - INFO - Executing scraper: Plastemart
+2026-07-09 15:50:53,730 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-09 15:50:54,730 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-09 15:50:56,812 - plastemart_scraper - INFO - Discovered 40 uploaded price sheets on Plastemart.
+2026-07-09 15:51:02,729 - main - INFO - Finished executing Plastemart. Captured items: Prices (34959), Competitors (0), Customers (0), Materials (34959), Regions (34959)
+2026-07-09 15:51:02,730 - main - INFO - Executing scraper: IndiaMART
+2026-07-09 15:51:02,730 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-09 15:51:03,730 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:51:04,276 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-09 15:51:04,276 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-09 15:51:04,279 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:51:04,280 - main - INFO - Executing scraper: Alibaba
+2026-07-09 15:51:04,280 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-09 15:51:05,280 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-09 15:51:06,416 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:51:06,416 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-09 15:51:06,418 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:51:06,419 - main - INFO - Executing scraper: TradeIndia
+2026-07-09 15:51:06,419 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-09 15:51:07,419 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-09 15:51:08,182 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-09 15:51:08,182 - main - INFO - Executing scraper: Global Sources
+2026-07-09 15:51:08,182 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-09 15:51:09,183 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:51:09,921 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:51:09,921 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-09 15:51:09,923 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-09 15:51:09,923 - main - INFO - Executing scraper: Materials Catalog
+2026-07-09 15:51:09,923 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-09 15:51:10,924 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-09 15:51:10,927 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:51:12,929 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-09 15:51:12,931 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:51:16,932 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-09 15:51:16,936 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:51:24,936 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-09 15:51:24,936 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-09 15:51:24,936 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:51:24,936 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-09 15:51:34,699 - main - INFO - Successfully generated prices.csv with 42 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\prices.csv
+2026-07-09 15:51:34,701 - main - INFO - Successfully generated competitors.csv with 16 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\competitors.csv
+2026-07-09 15:51:34,703 - main - INFO - Successfully generated customers.csv with 8 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\customers.csv
+2026-07-09 15:51:34,705 - main - INFO - Successfully generated materials.csv with 83 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\materials.csv
+2026-07-09 15:51:34,714 - main - INFO - Successfully generated regions.csv with 1145 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\regions.csv
+2026-07-09 15:51:34,714 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!
+2026-07-09 15:58:54,799 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-09 15:58:54,799 - main - INFO - Executing scraper: ChemOrbis
+2026-07-09 15:58:54,799 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-09 15:58:55,813 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-09 15:58:57,347 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-09 15:58:57,347 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-09 15:58:57,350 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:58:57,350 - main - INFO - Executing scraper: Polymerupdate
+2026-07-09 15:58:57,350 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-09 15:58:58,352 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-09 15:58:58,979 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-09 15:58:58,995 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-09 15:58:58,995 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:58:58,995 - main - INFO - Executing scraper: Plastemart
+2026-07-09 15:58:58,995 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-09 15:58:59,998 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-09 15:59:01,638 - plastemart_scraper - INFO - Discovered 40 uploaded price sheets on Plastemart.
+2026-07-09 15:59:03,547 - plastemart_scraper - INFO - Generating realistic fallback data for Plastemart price circulars...
+2026-07-09 15:59:03,547 - main - INFO - Finished executing Plastemart. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 15:59:03,547 - main - INFO - Executing scraper: IndiaMART
+2026-07-09 15:59:03,547 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-09 15:59:04,559 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:59:05,142 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-09 15:59:05,142 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-09 15:59:05,142 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:59:05,142 - main - INFO - Executing scraper: Alibaba
+2026-07-09 15:59:05,142 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-09 15:59:06,151 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-09 15:59:07,440 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:59:07,440 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-09 15:59:07,442 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 15:59:07,443 - main - INFO - Executing scraper: TradeIndia
+2026-07-09 15:59:07,444 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-09 15:59:08,445 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-09 15:59:09,164 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-09 15:59:09,164 - main - INFO - Executing scraper: Global Sources
+2026-07-09 15:59:09,164 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-09 15:59:10,175 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 15:59:10,912 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 15:59:10,912 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-09 15:59:10,912 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-09 15:59:10,912 - main - INFO - Executing scraper: Materials Catalog
+2026-07-09 15:59:10,912 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-09 15:59:11,924 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-09 15:59:11,928 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:59:13,929 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-09 15:59:13,929 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:59:17,932 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-09 15:59:17,932 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 15:59:25,938 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-09 15:59:25,938 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-09 15:59:25,938 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 15:59:25,938 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-09 15:59:26,006 - main - INFO - Successfully generated prices.csv with 36 records at c:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\prices.csv
+2026-07-09 15:59:26,007 - main - INFO - Successfully generated competitors.csv with 16 records at c:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\competitors.csv
+2026-07-09 15:59:26,009 - main - INFO - Successfully generated customers.csv with 8 records at c:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\customers.csv
+2026-07-09 15:59:26,011 - main - INFO - Successfully generated materials.csv with 77 records at c:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\materials.csv
+2026-07-09 15:59:26,013 - main - INFO - Successfully generated regions.csv with 74 records at c:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\regions.csv
+2026-07-09 15:59:26,014 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!
+2026-07-09 17:33:07,519 - main - INFO - Initializing Global Plastic Market Intelligence collector...
+2026-07-09 17:33:07,519 - main - INFO - Executing scraper: ChemOrbis
+2026-07-09 17:33:07,519 - chemorbis_scraper - INFO - Starting ChemOrbis scraper...
+2026-07-09 17:33:08,520 - helpers - INFO - HTTP GET to https://www.chemorbis.com/en/plastics-news (Attempt 1/3)
+2026-07-09 17:33:10,129 - chemorbis_scraper - INFO - No prices parsed from public HTML. Using fallback simulation.
+2026-07-09 17:33:10,129 - chemorbis_scraper - INFO - Generating realistic fallback data for ChemOrbis public pricing feeds...
+2026-07-09 17:33:10,131 - main - INFO - Finished executing ChemOrbis. Captured items: Prices (16), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 17:33:10,131 - main - INFO - Executing scraper: Polymerupdate
+2026-07-09 17:33:10,131 - polymerupdate_scraper - INFO - Starting Polymerupdate scraper...
+2026-07-09 17:33:11,133 - helpers - INFO - HTTP GET to https://www.polymerupdate.com/ (Attempt 1/3)
+2026-07-09 17:33:11,883 - polymerupdate_scraper - INFO - No pricing records found in HTML, calling fallback simulation.
+2026-07-09 17:33:11,883 - polymerupdate_scraper - INFO - Generating realistic fallback data for Polymerupdate feeds...
+2026-07-09 17:33:11,885 - main - INFO - Finished executing Polymerupdate. Captured items: Prices (14), Competitors (0), Customers (0), Materials (14), Regions (14)
+2026-07-09 17:33:11,885 - main - INFO - Executing scraper: Plastemart
+2026-07-09 17:33:11,886 - plastemart_scraper - INFO - Starting Plastemart scraper...
+2026-07-09 17:33:12,907 - helpers - INFO - HTTP GET to https://www.plastemart.com (Attempt 1/3)
+2026-07-09 17:33:14,590 - plastemart_scraper - INFO - Discovered 41 uploaded price sheets on Plastemart.
+2026-07-09 17:33:18,716 - main - INFO - Finished executing Plastemart. Captured items: Prices (33602), Competitors (0), Customers (0), Materials (33602), Regions (33602)
+2026-07-09 17:33:18,716 - main - INFO - Executing scraper: IndiaMART
+2026-07-09 17:33:18,716 - indiamart_scraper - INFO - Starting IndiaMART scraper...
+2026-07-09 17:33:19,717 - helpers - INFO - HTTP GET to https://dir.indiamart.com/search.mp?ss=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 17:33:21,135 - indiamart_scraper - INFO - No supplier listings found in HTML, calling fallback simulation.
+2026-07-09 17:33:21,135 - indiamart_scraper - INFO - Generating realistic fallback data for IndiaMART listings...
+2026-07-09 17:33:21,139 - main - INFO - Finished executing IndiaMART. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 17:33:21,139 - main - INFO - Executing scraper: Alibaba
+2026-07-09 17:33:21,139 - alibaba_scraper - INFO - Starting Alibaba scraper...
+2026-07-09 17:33:22,141 - helpers - INFO - HTTP GET to https://www.alibaba.com/trade/search?SearchText=virgin+polymer (Attempt 1/3)
+2026-07-09 17:33:23,712 - alibaba_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 17:33:23,712 - alibaba_scraper - INFO - Generating realistic fallback data for Alibaba listings...
+2026-07-09 17:33:23,713 - main - INFO - Finished executing Alibaba. Captured items: Prices (0), Competitors (8), Customers (7), Materials (15), Regions (15)
+2026-07-09 17:33:23,713 - main - INFO - Executing scraper: TradeIndia
+2026-07-09 17:33:23,714 - tradeindia_scraper - INFO - Starting TradeIndia scraper...
+2026-07-09 17:33:24,714 - helpers - INFO - HTTP GET to https://www.tradeindia.com/manufacturers/virgin-plastic-granules.html (Attempt 1/3)
+2026-07-09 17:33:25,503 - main - INFO - Finished executing TradeIndia. Captured items: Prices (0), Competitors (24), Customers (0), Materials (24), Regions (24)
+2026-07-09 17:33:25,504 - main - INFO - Executing scraper: Global Sources
+2026-07-09 17:33:25,504 - globalsources_scraper - INFO - Starting Global Sources scraper...
+2026-07-09 17:33:26,504 - helpers - INFO - HTTP GET to https://www.globalsources.com/searchProducts?keyword=virgin+plastic+granules (Attempt 1/3)
+2026-07-09 17:33:27,240 - globalsources_scraper - INFO - No competitor records found in HTML. Calling fallback simulation.
+2026-07-09 17:33:27,240 - globalsources_scraper - INFO - Generating realistic fallback data for Global Sources listings...
+2026-07-09 17:33:27,241 - main - INFO - Finished executing Global Sources. Captured items: Prices (0), Competitors (7), Customers (5), Materials (12), Regions (12)
+2026-07-09 17:33:27,242 - main - INFO - Executing scraper: Materials Catalog
+2026-07-09 17:33:27,242 - materials_scraper - INFO - Starting materials catalog scraper...
+2026-07-09 17:33:28,243 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 1/3)
+2026-07-09 17:33:28,321 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 1: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 17:33:30,322 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 2/3)
+2026-07-09 17:33:30,324 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 2: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 17:33:34,325 - helpers - INFO - HTTP GET to https://www.omnexus.specialchem.com/ (Attempt 3/3)
+2026-07-09 17:33:34,329 - helpers - ERROR - Request exception for URL https://www.omnexus.specialchem.com/ on attempt 3: HTTPSConnectionPool(host='www.omnexus.specialchem.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.omnexus.specialchem.com', port=443): Failed to resolve 'www.omnexus.specialchem.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-09 17:33:42,330 - materials_scraper - WARNING - Could not reach materials catalog. Running fallback simulator.
+2026-07-09 17:33:42,330 - materials_scraper - INFO - Generating realistic fallback data for materials catalog...
+2026-07-09 17:33:42,330 - main - INFO - Finished executing Materials Catalog. Captured items: Prices (0), Competitors (0), Customers (0), Materials (16), Regions (16)
+2026-07-09 17:33:42,330 - main - INFO - Aggregating, cleaning, and validating all scraped datasets...
+2026-07-09 17:33:46,119 - main - INFO - Successfully generated prices.csv with 41 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\prices.csv
+2026-07-09 17:33:46,122 - main - INFO - Successfully generated competitors.csv with 16 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\competitors.csv
+2026-07-09 17:33:46,125 - main - INFO - Successfully generated customers.csv with 8 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\customers.csv
+2026-07-09 17:33:46,128 - main - INFO - Successfully generated materials.csv with 82 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\materials.csv
+2026-07-09 17:33:46,136 - main - INFO - Successfully generated regions.csv with 1080 records at C:\Users\sneha c\Downloads\Global_Plastic_Market_Intelligence copy\Global_Plastic_Market_Intelligence copy\output\regions.csv
+2026-07-09 17:33:46,136 - main - INFO - Global Plastic Market Intelligence data collection completed successfully!

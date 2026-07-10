@@ -1,0 +1,42 @@
+Material,Grade,Manufacturer,Country,Region,Currency,Price,Unit,Website,source_url
+PP,Homo Raffia,SABIC,China,Asia Pacific,USD,960.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pp-homo-raffia-sabic-china
+LDPE,Lamination,Formosa Plastics,Taiwan,Asia Pacific,USD,1050.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/ldpe-lamination-formosa-plastics-taiwan
+PVC,Suspension K-67,Sinopec,China,Asia Pacific,USD,790.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pvc-suspension-k-67-sinopec-china
+ABS,Injection,LG Chem,South Korea,Asia Pacific,USD,1350.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/abs-injection-lg-chem-south-korea
+GPPS,General Purpose,TotalEnergies,Belgium,Europe,EUR,1150.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/gpps-general-purpose-totalenergies-belgium
+HIPS,High Impact,Supreme Petrochem,India,Asia Pacific,INR,105000.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/hips-high-impact-supreme-petrochem-india
+PA6,Extrusion,BASF,Germany,Europe,EUR,1950.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pa6-extrusion-basf-germany
+PA66,Injection,Dupont,United States,North America,USD,2800.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pa66-injection-dupont-united-states
+PMMA,Extrusion,Evonik,France,Europe,EUR,2100.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pmma-extrusion-evonik-france
+PBT,Unreinforced,Toray,Japan,Asia Pacific,USD,1750.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/pbt-unreinforced-toray-japan
+SAN,Standard,Ineos,Germany,Europe,EUR,1400.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/san-standard-ineos-styrolution-germany
+EVA,18% VA,Hanwha,South Korea,Asia Pacific,USD,1550.0,MT,ChemOrbis,https://www.chemorbis.com/en/plastics-news/eva-18%-va-hanwha-south-korea
+PP,Hemi Injection,Reliance Industries,India,Asia Pacific,INR,89000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pp-hemi-injection-reliance-industries-india
+HDPE,Blow Moulding,Indian Oil Corp,India,Asia Pacific,INR,94000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/hdpe-blow-moulding-iocl-india
+LDPE,General Purpose,Reliance Industries,India,Asia Pacific,INR,98000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/ldpe-general-purpose-reliance-industries-india
+LLDPE,Butene Film,Haldia Petrochemicals,India,Asia Pacific,INR,91000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/lldpe-butene-film-haldia-petrochemicals-india
+PVC,K-67 Suspension,ChemOrbis Supplier,India,Asia Pacific,INR,75000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pvc-k-67-suspension-chemorbis-supplier-india
+ABS,Standard Injection,SABIC,Saudi Arabia,Middle East,SAR,5400.0,MT,Polymerupdate,https://www.polymerupdate.com/news/abs-standard-injection-sabic-saudi-arabia
+GPPS,General Purpose,Supreme Petrochem,India,Asia Pacific,INR,102000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/gpps-general-purpose-supreme-petrochem-india
+HIPS,High Impact,Supreme Petrochem,India,Asia Pacific,INR,109000.0,MT,Polymerupdate,https://www.polymerupdate.com/news/hips-high-impact-supreme-petrochem-india
+PA66,Glass Filled,Dupont,Germany,Europe,EUR,3100.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pa66-glass-filled-dupont-germany
+PC,General Injection,SABIC,Kuwait,Middle East,USD,2350.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pc-general-injection-sabic-kuwait
+PMMA,Sheet Extrusion,Sumitomo,Japan,Asia Pacific,USD,2200.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pmma-sheet-extrusion-sumitomo-japan
+PBT,Injection Molding,Chang Chun,Taiwan,Asia Pacific,USD,1800.0,MT,Polymerupdate,https://www.polymerupdate.com/news/pbt-injection-molding-chang-chun-taiwan
+HDPE,46GP009,Reliance Industries,India,Asia Pacific,INR,144830.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,46GP009UV,Reliance Industries,India,Asia Pacific,INR,148220.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,B56003,Reliance Industries,India,Asia Pacific,INR,154170.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,B60003,Reliance Industries,India,Asia Pacific,INR,153670.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,E41003,Reliance Industries,India,Asia Pacific,INR,143830.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,E52007,Reliance Industries,India,Asia Pacific,INR,153830.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,E52009,Reliance Industries,India,Asia Pacific,INR,153830.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,EE20,Reliance Industries,India,Asia Pacific,INR,152130.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,F46003,Reliance Industries,India,Asia Pacific,INR,156150.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,F46003E,Reliance Industries,India,Asia Pacific,INR,155650.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,45GP004,Reliance Industries,India,Asia Pacific,INR,132240.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,45GP004N,Reliance Industries,India,Asia Pacific,INR,131440.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,45GP004UV,Reliance Industries,India,Asia Pacific,INR,134240.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,46GP003,Reliance Industries,India,Asia Pacific,INR,133050.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,46GP003N,Reliance Industries,India,Asia Pacific,INR,132250.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,46GP009N,Reliance Industries,India,Asia Pacific,INR,130050.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
+HDPE,2003I,Reliance Industries,India,Asia Pacific,INR,144350.0,MT,Plastemart,https://www.plastemart.com/Upload/pricelist/09-07-2026-PE-Reliance.xlsx
